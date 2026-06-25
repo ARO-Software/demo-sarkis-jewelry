@@ -1,0 +1,26 @@
+{
+  "id": "J2",
+  "name": "Sarkis Jewelry",
+  "slug": "sarkis-jewelry",
+  "arabic_name": "",
+  "established": "",
+  "phone": "+962778855991",
+  "whatsapp": "962778855991",
+  "category": "jewelry store",
+  "address": "Amman",
+  "scout_notes": "18k white gold + diamonds; FB 1.8K; no own site (Sakkijha/Saint Sarkis sites are different businesses)",
+  "facebook_url": "https://facebook.com/SarkisJewelry",
+  "instagram_url": "https://instagram.com/sarkisjewelry_",
+  "maps_url": "https://www.google.com/maps/place/Sarkis+Jewelry/@31.9567663,35.8683577,17z/data=!4m2!3m1!1s0x151ca11f2025f797:0x742f82a1a47eb154",
+  "lat": "31.9567663",
+  "lng": "35.8683577",
+  "map_embed": "https://maps.google.com/maps?q=31.9567663,35.8683577&z=17&hl=ar&output=embed",
+  "photos": [
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF1K38Medy-_rglR8Juvo5JG6gxTulIXS9gaol6yM6gUjsFElVkWjMoEPmNisGqveRJhya47mcfQzsHETOgo0iN30-YtcsEMoxY3118tv43o44PtCKPYPt9UGXZIAdaJGiyCdil=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF6UR67MLkeQlJrcQ6eUYlrOY_QTpWncARQn5ne62M31oUkiF-laDmpcoR7gxXW5n6CbC95BEOBvM-TcsS73V6-E3JUeM6QgsXFIH059Qpt4CG00CqEIXma7XrKPLHHSKdEcLja=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFlwIkV3nRgzzFPoKydNM-V1AR9c_49vldBNcnHNpWYeLb-oJ-M4J09u2cGW2eto9KG-OAUJEDjfNJDnDg55GCPTIKflrugZnbOFZ0qUfJxTv-z8tXSDT4kBtGMsML94DKgBEJt=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEworlEma8RPhMyPFnumh4DKju1xobMHsT6BaCjps2m-2fL7ZfzFtgRu_uLhj7s_5DSLwSNM5mQ7-HlGJJ6F2ucRxuY9P_PMLBhwcskB7ZjjoCtg8Bs6VaOn8YxJWzhXleqw6j_=w1280-h960-k-no"
+  ],
+  "repo": "demo-sarkis-jewelry",
+  "demo_url": "https://aro-software.github.io/demo-sarkis-jewelry/"
+}
